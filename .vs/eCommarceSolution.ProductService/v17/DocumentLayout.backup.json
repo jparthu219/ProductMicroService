@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\microService\\eCommarceSolution.ProductService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|d:\\microservice\\ecommarcesolution.productservice\\productmicroservice.core\\dto\\productreqdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|solutionrelative:productmicroservice.core\\dto\\productreqdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|d:\\microservice\\ecommarcesolution.productservice\\productmicroservice.core\\dto\\categoryoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|solutionrelative:productmicroservice.core\\dto\\categoryoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|d:\\microservice\\ecommarcesolution.productservice\\productmicroservice.core\\iservices\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|solutionrelative:productmicroservice.core\\iservices\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|d:\\microservice\\ecommarcesolution.productservice\\productmicroservice.core\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|solutionrelative:productmicroservice.core\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E07CFD4-D913-4E4B-A5C3-C7A34B59353F}|ProductsMicroService.API\\ProductsMicroService.API.csproj|d:\\microservice\\ecommarcesolution.productservice\\productsmicroservice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E07CFD4-D913-4E4B-A5C3-C7A34B59353F}|ProductsMicroService.API\\ProductsMicroService.API.csproj|solutionrelative:productsmicroservice.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|d:\\microservice\\ecommarcesolution.productservice\\productmicroservice.core\\entities\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|solutionrelative:productmicroservice.core\\entities\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01B6BED2-D87B-4E66-8524-00738F9C4695}|ProductMicroservice.Infra\\ProductMicroservice.Infra.csproj|d:\\microservice\\ecommarcesolution.productservice\\productmicroservice.infra\\repo\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01B6BED2-D87B-4E66-8524-00738F9C4695}|ProductMicroservice.Infra\\ProductMicroservice.Infra.csproj|solutionrelative:productmicroservice.infra\\repo\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|d:\\microservice\\ecommarcesolution.productservice\\productmicroservice.core\\dto\\productresdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|solutionrelative:productmicroservice.core\\dto\\productresdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E07CFD4-D913-4E4B-A5C3-C7A34B59353F}|ProductsMicroService.API\\ProductsMicroService.API.csproj|d:\\microservice\\ecommarcesolution.productservice\\productsmicroservice.api\\middleware\\exeptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E07CFD4-D913-4E4B-A5C3-C7A34B59353F}|ProductsMicroService.API\\ProductsMicroService.API.csproj|solutionrelative:productsmicroservice.api\\middleware\\exeptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|d:\\microservice\\ecommarcesolution.productservice\\productmicroservice.core\\irepo\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|solutionrelative:productmicroservice.core\\irepo\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E07CFD4-D913-4E4B-A5C3-C7A34B59353F}|ProductsMicroService.API\\ProductsMicroService.API.csproj|d:\\microservice\\ecommarcesolution.productservice\\productsmicroservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E07CFD4-D913-4E4B-A5C3-C7A34B59353F}|ProductsMicroService.API\\ProductsMicroService.API.csproj|solutionrelative:productsmicroservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01B6BED2-D87B-4E66-8524-00738F9C4695}|ProductMicroservice.Infra\\ProductMicroservice.Infra.csproj|d:\\microservice\\ecommarcesolution.productservice\\productmicroservice.infra\\appdbcontext\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01B6BED2-D87B-4E66-8524-00738F9C4695}|ProductMicroservice.Infra\\ProductMicroservice.Infra.csproj|solutionrelative:productmicroservice.infra\\appdbcontext\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|d:\\microservice\\ecommarcesolution.productservice\\productmicroservice.core\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE42C427-F246-42E6-B7AF-47F424A91059}|ProductMicroService.Core\\ProductMicroService.Core.csproj|solutionrelative:productmicroservice.core\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E07CFD4-D913-4E4B-A5C3-C7A34B59353F}|ProductsMicroService.API\\ProductsMicroService.API.csproj|d:\\microservice\\ecommarcesolution.productservice\\productsmicroservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E07CFD4-D913-4E4B-A5C3-C7A34B59353F}|ProductsMicroService.API\\ProductsMicroService.API.csproj|solutionrelative:productsmicroservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 29,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IProductRepo.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\IRepo\\IProductRepo.cs",
+              "RelativeDocumentMoniker": "ProductMicroService.Core\\IRepo\\IProductRepo.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\IRepo\\IProductRepo.cs",
+              "RelativeToolTip": "ProductMicroService.Core\\IRepo\\IProductRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T10:27:02.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ProductMicroService.Core\\Services\\ProductService.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\Services\\ProductService.cs",
+              "RelativeToolTip": "ProductMicroService.Core\\Services\\ProductService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwFcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T10:26:27.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\IServices\\IProductService.cs",
+              "RelativeDocumentMoniker": "ProductMicroService.Core\\IServices\\IProductService.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\IServices\\IProductService.cs",
+              "RelativeToolTip": "ProductMicroService.Core\\IServices\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T10:25:14.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductReqDTO.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\DTO\\ProductReqDTO.cs",
+              "RelativeDocumentMoniker": "ProductMicroService.Core\\DTO\\ProductReqDTO.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\DTO\\ProductReqDTO.cs",
+              "RelativeToolTip": "ProductMicroService.Core\\DTO\\ProductReqDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T10:22:27.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductsMicroService.API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductsMicroService.API\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductsMicroService.API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductsMicroService.API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwC8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T10:21:41.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "ProductMicroService.Core\\DependencyInjection.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\DependencyInjection.cs",
+              "RelativeToolTip": "ProductMicroService.Core\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T10:55:15.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Products.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\Entities\\Products.cs",
+              "RelativeDocumentMoniker": "ProductMicroService.Core\\Entities\\Products.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\Entities\\Products.cs",
+              "RelativeToolTip": "ProductMicroService.Core\\Entities\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T10:45:59.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroservice.Infra\\AppDbContext\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "ProductMicroservice.Infra\\AppDbContext\\ApplicationContext.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroservice.Infra\\AppDbContext\\ApplicationContext.cs",
+              "RelativeToolTip": "ProductMicroservice.Infra\\AppDbContext\\ApplicationContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T10:30:16.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryOptions.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\DTO\\CategoryOptions.cs",
+              "RelativeDocumentMoniker": "ProductMicroService.Core\\DTO\\CategoryOptions.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\DTO\\CategoryOptions.cs",
+              "RelativeToolTip": "ProductMicroService.Core\\DTO\\CategoryOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T11:49:53.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductRepo.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroservice.Infra\\Repo\\ProductRepo.cs",
+              "RelativeDocumentMoniker": "ProductMicroservice.Infra\\Repo\\ProductRepo.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroservice.Infra\\Repo\\ProductRepo.cs",
+              "RelativeToolTip": "ProductMicroservice.Infra\\Repo\\ProductRepo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T10:27:27.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductResDTO.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\DTO\\ProductResDTO.cs",
+              "RelativeDocumentMoniker": "ProductMicroService.Core\\DTO\\ProductResDTO.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductMicroService.Core\\DTO\\ProductResDTO.cs",
+              "RelativeToolTip": "ProductMicroService.Core\\DTO\\ProductResDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T10:37:51.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductsMicroService.API\\Program.cs",
+              "RelativeDocumentMoniker": "ProductsMicroService.API\\Program.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductsMicroService.API\\Program.cs",
+              "RelativeToolTip": "ProductsMicroService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T10:59:42.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExeptionMiddleware.cs",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductsMicroService.API\\Middleware\\ExeptionMiddleware.cs",
+              "RelativeDocumentMoniker": "ProductsMicroService.API\\Middleware\\ExeptionMiddleware.cs",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductsMicroService.API\\Middleware\\ExeptionMiddleware.cs",
+              "RelativeToolTip": "ProductsMicroService.API\\Middleware\\ExeptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T11:20:03.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\microService\\eCommarceSolution.ProductService\\ProductsMicroService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductsMicroService.API\\appsettings.json",
+              "ToolTip": "D:\\microService\\eCommarceSolution.ProductService\\ProductsMicroService.API\\appsettings.json",
+              "RelativeToolTip": "ProductsMicroService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-30T10:28:07.714Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
